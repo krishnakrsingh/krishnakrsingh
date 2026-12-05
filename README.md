@@ -18,6 +18,8 @@
   <sub>cybersecurity&nbsp;&nbsp;·&nbsp;&nbsp;embedded / iot&nbsp;&nbsp;·&nbsp;&nbsp;ai / llms&nbsp;&nbsp;·&nbsp;&nbsp;systems&nbsp;&nbsp;·&nbsp;&nbsp;autonomous infrastructure</sub>
 </p>
 
+<p align="center"><b>Everything is iterative. That’s the point.</b></p>
+
 <br>
 
 <p align="center">
