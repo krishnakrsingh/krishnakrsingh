@@ -1,39 +1,25 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishnakrsingh/krishnakrsingh/main/assets/ascii-butterfly-dark.gif">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krishnakrsingh/krishnakrsingh/main/assets/ascii-butterfly-light.gif">
-    <img src="https://raw.githubusercontent.com/krishnakrsingh/krishnakrsingh/main/assets/ascii-butterfly-light.gif" width="880" alt="An animated ASCII butterfly, drawn in rose and ink, beating its wings beside an editorial statement: Nothing here is static.">
-  </picture>
-</div>
+# $ whoami → Krishna
 
-<br>
+  Don’t compete for the top. Assume it — and let everyone else adjust to the new standard.
 
-<p align="center">
-  <i>Don’t compete for the top. Assume it —<br>
-  and let everyone else adjust to the new standard.</i>
-</p>
+📨 **Reach me:** [krishnaaxkr@gmail.com](mailto:krishnaaxkr@gmail.com)
 
-<p align="center">
-  <b>Krishna</b><br>
-  <sub>cybersecurity&nbsp;&nbsp;·&nbsp;&nbsp;embedded / iot&nbsp;&nbsp;·&nbsp;&nbsp;ai / llms&nbsp;&nbsp;·&nbsp;&nbsp;systems&nbsp;&nbsp;·&nbsp;&nbsp;autonomous infrastructure</sub>
-</p>
+---
 
-<p align="center"><b>Everything is iterative. That’s the point.</b></p>
+### Exploring ideas until they mature into systems worth scaling.
 
-<br>
+Every repo here is a snapshot of ongoing experiments — ideas under pressure, sharpened by failure, rebuilt with intent.
 
-<p align="center">
-  If the architecture interests you, explore the code.<br>
-  If the logic inspires you, extend it.<br>
-  If the implementation challenges you, start a discussion.
-</p>
+<br />
 
-<br>
+- 🛠️ **If the architecture interests you**, explore the code.
+- 💡 **If the logic inspires you**, extend it.
+- 🧵 **If the implementation challenges you**, start a discussion.
 
-<p align="center">
-  <a href="mailto:krishnaaxkr@gmail.com">krishnaaxkr@gmail.com</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/krishnakrsingh?tab=repositories">repositories</a>
-</p>
+<br />
 
-<p align="center"><sub>ascii · butterflies · systems</sub></p>
+**Nothing here is static. Everything is iterative. That’s the point.**
+
+---
+
+### 🛠️ Cybersecurity • Embedded/IoT • AI/LLMs • Systems • Autonomous Infrastructure
