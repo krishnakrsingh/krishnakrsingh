@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishnakrsingh/krishnakrsingh/main/assets/ascii-butterfly-dark.gif">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krishnakrsingh/krishnakrsingh/main/assets/ascii-butterfly-light.gif">
-    <img src="https://raw.githubusercontent.com/krishnakrsingh/krishnakrsingh/main/assets/ascii-butterfly-light.gif" width="880" alt="An animated ASCII butterfly in a terminal: $ whoami, krishna. Focus areas: cybersecurity, embedded/IoT, AI/LLMs, systems.">
+    <img src="https://raw.githubusercontent.com/krishnakrsingh/krishnakrsingh/main/assets/ascii-butterfly-light.gif" width="880" alt="An animated ASCII butterfly, drawn in rose and ink, beating its wings beside an editorial statement: Nothing here is static.">
   </picture>
 </div>
 
@@ -16,17 +16,6 @@
 <p align="center">
   <b>Krishna</b><br>
   <sub>cybersecurity&nbsp;&nbsp;·&nbsp;&nbsp;embedded / iot&nbsp;&nbsp;·&nbsp;&nbsp;ai / llms&nbsp;&nbsp;·&nbsp;&nbsp;systems&nbsp;&nbsp;·&nbsp;&nbsp;autonomous infrastructure</sub>
-</p>
-
-<br>
-
-<p align="center">
-  Every repo here is a snapshot of ongoing experiments —<br>
-  ideas under pressure, sharpened by failure, rebuilt with intent.
-</p>
-
-<p align="center">
-  <b>Nothing here is static. Everything is iterative. That’s the point.</b>
 </p>
 
 <br>
